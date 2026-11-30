@@ -1,0 +1,41 @@
+{
+ "EventHeader": {
+  "Size": 124,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 21628,
+  "ProcessId": 9712,
+  "TimeStamp": 134379104522808914,
+  "ProviderId": "{7DD42A49-5329-4832-8DFD-43D979153A88}",
+  "EventDescriptor": {
+   "Id": 12,
+   "Version": 0,
+   "Channel": 16,
+   "Level": 4,
+   "Opcode": 12,
+   "Task": 10,
+   "Keyword": 9223372036854775824
+  },
+  "KernelTime": 1,
+  "UserTime": 4,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "KERNEL_NETWORK_TASK_TCPIP",
+ "PID": "9712",
+ "size": "0",
+ "daddr": "127.0.0.1",
+ "saddr": "127.0.0.1",
+ "dport": "58857",
+ "sport": "57711",
+ "mss": "65495",
+ "sackopt": "1",
+ "tsopt": "0",
+ "wsopt": "1",
+ "rcvwin": "65535",
+ "rcvwinscale": "8",
+ "sndwinscale": "8",
+ "seqnum": "0",
+ "connid": "0",
+ "Description": "TCPv4: Connection attempted between %4:%6 and %3:%5. "
+}

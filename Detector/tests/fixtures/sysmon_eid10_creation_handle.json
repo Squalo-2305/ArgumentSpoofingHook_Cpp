@@ -1,0 +1,38 @@
+{
+ "EventHeader": {
+  "Size": 3818,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 27552,
+  "ProcessId": 12296,
+  "TimeStamp": 134379148571166333,
+  "ProviderId": "{5770385F-C22A-43E0-BF4C-06F5698FFBD9}",
+  "EventDescriptor": {
+   "Id": 10,
+   "Version": 3,
+   "Channel": 16,
+   "Level": 4,
+   "Opcode": 0,
+   "Task": 10,
+   "Keyword": 9223372036854775808
+  },
+  "KernelTime": 27,
+  "UserTime": 2,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "PROCESS ACCESSED (RULE: PROCESSACCESS)",
+ "RuleName": "argspoof-access",
+ "UtcTime": "2026-10-31 10:07:37.114",
+ "SourceProcessGUID": "{3b9eb7bc-bde7-6ae5-4097-010000006400}",
+ "SourceProcessId": "33620",
+ "SourceThreadId": "25316",
+ "SourceImage": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+ "TargetProcessGUID": "{3b9eb7bc-bde9-6ae5-4397-010000006400}",
+ "TargetProcessId": "21356",
+ "TargetImage": "C:\\WINDOWS\\SYSTEM32\\ping.exe",
+ "GrantedAccess": "0x1FFFFF",
+ "CallTrace": "C:\\WINDOWS\\SYSTEM32\\ntdll.dll+163764|C:\\WINDOWS\\System32\\KERNELBASE.dll+8080a|C:\\WINDOWS\\System32\\KERNELBASE.dll+7d656|C:\\WINDOWS\\System32\\KERNEL32.DLL+3c884|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+10bee3|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+10bd0d|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+2f24b|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+2ec15|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+3028c|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+2e2ec|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+67851|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+2f007|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+2ec15|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+3028c|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+5ff14|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+5f875|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+a752c|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+a853c|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+13ce98|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+13ca92|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+13c0e4|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+13bf22|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+13bdff|C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll+137587",
+ "SourceUser": "HOST\\user",
+ "TargetUser": "HOST\\user"
+}

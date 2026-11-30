@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest-tmp/
+
+# Detector runtime output (host-specific: real pids, paths, command lines)
+alerts.jsonl
+signals.jsonl
+
+# Visual Studio / MSVC build output
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.sln.docstates
+*.suo
+*.obj
+*.iobj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.recipe
+*.log
+*.lastbuildstate
+*.aps
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+{
+  "_comment": "Layer 3 behaviour profiles. First profile matching image (+ args_regex on the CREATION-time command line) decides; anything not listed in 'allowed' is unexpected. Keep this list short and baseline-driven: Windows 11 inbox apps (e.g. new Notepad) legitimately use the network.",
+  "profiles": [
+    {"image": "svchost.exe", "args_regex": "^(?!.*\\s-k(\\s|$))", "allowed": []},
+    {"image": "conhost.exe", "args_regex": null, "allowed": ["FILE_WRITE", "REGISTRY_WRITE"]},
+    {"image": "csrss.exe", "args_regex": null, "allowed": ["FILE_WRITE", "REGISTRY_WRITE"]}
+  ]
+}

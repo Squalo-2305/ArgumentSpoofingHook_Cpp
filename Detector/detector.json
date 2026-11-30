@@ -1,0 +1,37 @@
+{
+  "suspended_process_window_ms": 2000,
+  "behavioral_correlation_window_ms": 60000,
+  "sensitive_processes": ["explorer.exe", "lsass.exe", "winlogon.exe", "services.exe", "csrss.exe"],
+  "alert_threshold": 70,
+  "checkpoint_delays_ms": [500, 5000],
+  "periodic_recheck_ms": 120000,
+  "etw_flush_ms": 15,
+  "queue_size": 50000,
+  "sysmon_enabled": true,
+  "known_rewriters": [
+    {
+      "image": "conhost.exe",
+      "creation_regex": "^\"?[^\"\\s]*conhost\\.exe\"?\\s+0x[0-9a-fA-F]+(\\s+-ForceV\\d)?\\s*$",
+      "live_regex": "^\"?[^\"\\s]*conhost\\.exe\"?\\s+0x[0-9a-fA-F]+\\s*$"
+    }
+  ],
+  "weights": {
+    "L1_MISMATCH": 70,
+    "L1_LENGTH_TRUNCATED": 40,
+    "L1_BUFFER_MOVED": 30,
+    "L1_UNREADABLE": 0,
+    "L1_EMBEDDED_NUL": 10,
+    "L1_BASELINE_DISAGREE": 70,
+    "L1_RUNDOWN_CHANGED": 40,
+    "L2_SUSPENDED_START": 30,
+    "L2_REMOTE_WRITE": 40,
+    "L2_REMOTE_WRITE_EARLY": 50,
+    "L2_WRITE_SENSITIVE_TARGET": 20,
+    "L2_PROCESS_TAMPERING": 60,
+    "L3_NET_UNEXPECTED": 35,
+    "L3_CHILD_SPAWN_UNEXPECTED": 25,
+    "L4_BAD_ARGS_FOR_IMAGE": 25,
+    "L4_PARENT_CHILD_ANOMALY": 25,
+    "L4_IMAGE_MASQUERADE": 40
+  }
+}

@@ -1,0 +1,31 @@
+<!--
+  Minimal Sysmon configuration for the argspoof detector.
+  Install (elevated):  D:\tool\Sysmon\Sysmon64.exe -accepteula -i <this file>
+  Update config:       D:\tool\Sysmon\Sysmon64.exe -c <this file>
+  Remove completely:   D:\tool\Sysmon\Sysmon64.exe -u force
+
+  Events used by the detector:
+    1  ProcessCreate     kernel-callback command line = independent second baseline; OriginalFileName, parent command
+                         line, user, integrity level, hashes
+    25 ProcessTampering  image replaced / locked (process hollowing, herpaderping)
+
+  EID 10 (ProcessAccess) is deliberately NOT enabled. Two reasons: the same information already arrives through the
+  Kernel-Audit-API-Calls session (provider E02A841C..., id 5: emitter pid, target pid, DesiredAccess) which the
+  detector subscribes to anyway, and EID 10 costs far more to parse because every event carries a CallTrace string
+  measured at ~3.8 KB here. That provider also has the property the detector relies on: the handle CreateProcess
+  hands the parent (GrantedAccess 0x1FFFFF) is NOT reported, so a VM_WRITE access seen there was requested
+  explicitly. Layer 2 turns those into L2_REMOTE_WRITE_EARLY (parent, before the child ran) and L2_REMOTE_WRITE
+  (any other writer, or after the window). Re-enable EID 10 only if you want CallTrace-based attribution and can
+  afford the parse budget.
+-->
+<Sysmon schemaversion="4.90">
+  <HashAlgorithms>sha256</HashAlgorithms>
+  <EventFiltering>
+    <RuleGroup name="argspoof-create" groupRelation="or">
+      <ProcessCreate onmatch="exclude" />
+    </RuleGroup>
+    <RuleGroup name="argspoof-tamper" groupRelation="or">
+      <ProcessTampering onmatch="exclude" />
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

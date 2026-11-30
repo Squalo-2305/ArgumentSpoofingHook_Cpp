@@ -1,0 +1,30 @@
+{
+ "EventHeader": {
+  "Size": 92,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 21628,
+  "ProcessId": 9712,
+  "TimeStamp": 134379104522753963,
+  "ProviderId": "{E02A841C-75A3-4FA7-AFC8-AE09CF9B7F23}",
+  "EventDescriptor": {
+   "Id": 5,
+   "Version": 0,
+   "Channel": 0,
+   "Level": 4,
+   "Opcode": 0,
+   "Task": 0,
+   "Keyword": 0
+  },
+  "KernelTime": 1,
+  "UserTime": 4,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "MICROSOFT-WINDOWS-KERNEL-AUDIT-API-CALLS",
+ "TargetProcessId": "27708",
+ "DesiredAccess": "56",
+ "ReturnCode": "0",
+ "Description": "",
+ "_emitter_pid_is_self": true
+}

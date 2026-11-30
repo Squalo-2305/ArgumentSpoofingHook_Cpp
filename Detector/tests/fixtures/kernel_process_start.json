@@ -1,0 +1,42 @@
+{
+ "EventHeader": {
+  "Size": 256,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 21628,
+  "ProcessId": 9712,
+  "TimeStamp": 134379104519694887,
+  "ProviderId": "{22FB2CD6-0E7B-422B-A0C7-2FAD1FD0E716}",
+  "EventDescriptor": {
+   "Id": 1,
+   "Version": 4,
+   "Channel": 16,
+   "Level": 4,
+   "Opcode": 1,
+   "Task": 1,
+   "Keyword": 9223372036854775824
+  },
+  "KernelTime": 1,
+  "UserTime": 4,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "PROCESSSTART",
+ "ProcessID": "27708",
+ "ProcessSequenceNumber": "102849",
+ "CreateTime": "\u200e2026\u200e-\u200e10\u200e-\u200e31T08:54:11.969454900Z",
+ "ParentProcessID": "9712",
+ "ParentProcessSequenceNumber": "102848",
+ "SessionID": "21",
+ "Flags": null,
+ "ProcessTokenElevationType": "2",
+ "ProcessTokenIsElevated": "1",
+ "MandatoryLabel": "S-1-16-12288",
+ "ImageName": "\\Device\\HarddiskVolume3\\Windows\\System32\\PING.EXE",
+ "ImageChecksum": "0xB18C",
+ "TimeDateStamp": "0x5B8AC34B",
+ "PackageFullName": "",
+ "PackageRelativeAppId": "",
+ "SecurityMitigations": null,
+ "Description": "Process %1 started at time %3 by parent %4 running in session %6 with name %11.\r\nEnabled security mitigations: %16. "
+}

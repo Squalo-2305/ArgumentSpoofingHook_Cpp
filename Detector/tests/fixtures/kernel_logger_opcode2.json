@@ -1,0 +1,38 @@
+{
+ "EventHeader": {
+  "Size": 179,
+  "HeaderType": 0,
+  "Flags": 832,
+  "EventProperty": 0,
+  "ThreadId": 23432,
+  "ProcessId": 27708,
+  "TimeStamp": 134379104530006684,
+  "ProviderId": "{3D6FA8D0-FE05-11D0-9DDA-00C04FD7BA7C}",
+  "EventDescriptor": {
+   "Id": 0,
+   "Version": 4,
+   "Channel": 0,
+   "Level": 0,
+   "Opcode": 2,
+   "Task": 0,
+   "Keyword": 0
+  },
+  "KernelTime": 1,
+  "UserTime": 1,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "PROCESS",
+ "UniqueProcessKey": "0xFFFF9E015866F080",
+ "ProcessId": "0x6C3C",
+ "ParentId": "0x25F0",
+ "SessionId": "21",
+ "ExitStatus": "0",
+ "DirectoryTableBase": "0x50EA7F000",
+ "Flags": "0",
+ "UserSID": "\\\\HOST\\user",
+ "ImageFileName": "PING.EXE",
+ "CommandLine": "ping -n 2 127.0.0.1 -w 300",
+ "PackageFullName": "",
+ "ApplicationId": "",
+ "Description": ""
+}

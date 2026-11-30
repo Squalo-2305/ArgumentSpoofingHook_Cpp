@@ -1,0 +1,42 @@
+{
+ "EventHeader": {
+  "Size": 173,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 23432,
+  "ProcessId": 27708,
+  "TimeStamp": 134379104530006680,
+  "ProviderId": "{22FB2CD6-0E7B-422B-A0C7-2FAD1FD0E716}",
+  "EventDescriptor": {
+   "Id": 2,
+   "Version": 2,
+   "Channel": 16,
+   "Level": 4,
+   "Opcode": 2,
+   "Task": 2,
+   "Keyword": 9223372036854775824
+  },
+  "KernelTime": 1,
+  "UserTime": 1,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "PROCESSSTOP",
+ "ProcessID": "27708",
+ "ProcessSequenceNumber": "102849",
+ "CreateTime": "\u200e2026\u200e-\u200e10\u200e-\u200e31T08:54:11.969454900Z",
+ "ExitTime": "\u200e2026\u200e-\u200e10\u200e-\u200e31T08:54:13.000482600Z",
+ "ExitCode": "0",
+ "TokenElevationType": "2",
+ "HandleCount": "58",
+ "CommitCharge": "1032192",
+ "CommitPeak": "1040384",
+ "CPUCycleCount": "37901337",
+ "ReadOperationCount": "0",
+ "WriteOperationCount": "12",
+ "ReadTransferKiloBytes": "0",
+ "WriteTransferKiloBytes": "0",
+ "HardFaultCount": "0",
+ "ImageName": "PING.EXE",
+ "Description": "Process %1 (which started at time %3) stopped at time %4 with exit code %5. "
+}

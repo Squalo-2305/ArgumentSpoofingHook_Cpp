@@ -1,0 +1,33 @@
+{
+ "EventHeader": {
+  "Size": 218,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 23432,
+  "ProcessId": 27708,
+  "TimeStamp": 134379104519748344,
+  "ProviderId": "{22FB2CD6-0E7B-422B-A0C7-2FAD1FD0E716}",
+  "EventDescriptor": {
+   "Id": 5,
+   "Version": 0,
+   "Channel": 16,
+   "Level": 4,
+   "Opcode": 0,
+   "Task": 5,
+   "Keyword": 9223372036854775872
+  },
+  "KernelTime": 0,
+  "UserTime": 0,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "IMAGELOAD",
+ "ImageBase": "0x7FFAD4AE0000",
+ "ImageSize": "0x268000",
+ "ProcessID": "27708",
+ "ImageCheckSum": "2614080",
+ "TimeDateStamp": "1607703045",
+ "DefaultBase": "0x7FFAD4AE0000",
+ "ImageName": "\\Device\\HarddiskVolume3\\Windows\\System32\\ntdll.dll",
+ "Description": "Process %3 had an image loaded with name %7. "
+}

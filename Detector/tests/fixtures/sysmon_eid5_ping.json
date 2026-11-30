@@ -1,0 +1,31 @@
+{
+ "EventHeader": {
+  "Size": 254,
+  "HeaderType": 0,
+  "Flags": 576,
+  "EventProperty": 0,
+  "ThreadId": 27552,
+  "ProcessId": 12296,
+  "TimeStamp": 134379148581483224,
+  "ProviderId": "{5770385F-C22A-43E0-BF4C-06F5698FFBD9}",
+  "EventDescriptor": {
+   "Id": 5,
+   "Version": 3,
+   "Channel": 16,
+   "Level": 4,
+   "Opcode": 0,
+   "Task": 5,
+   "Keyword": 9223372036854775808
+  },
+  "KernelTime": 27,
+  "UserTime": 2,
+  "ActivityId": "{00000000-0000-0000-0000-000000000000}"
+ },
+ "Task Name": "PROCESS TERMINATED (RULE: PROCESSTERMINATE)",
+ "RuleName": "-",
+ "UtcTime": "2026-10-31 10:07:38.147",
+ "ProcessGuid": "{3b9eb7bc-bde9-6ae5-4397-010000006400}",
+ "ProcessId": "21356",
+ "Image": "C:\\Windows\\System32\\PING.EXE",
+ "User": "HOST\\user"
+}
