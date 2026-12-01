@@ -38,19 +38,6 @@ Detected end to end on the real technique: `L1_MISMATCH` (string replaced), `L1_
 `L2_REMOTE_WRITE_EARLY` / `L2_REMOTE_WRITE` (the `OpenProcess`+`VM_WRITE` itself, before or after the child ran),
 `L2_SUSPENDED_START` (created suspended and never resumed).
 
-## Files
-
-| Path | Contents |
-|---|---|
-| `BAO_CAO_KY_THUAT.md` | technical report (Vietnamese): architecture, measured numbers, findings, limits |
-| `docs/PLAN.md` | original implementation plan, kept for traceability |
-| `detector.json` | every tunable, including all signal weights |
-| `argspoof/` | detector code; only `sensors/` touches Win32 |
-| `argspoof/profiles.json` | Layer 3 behaviour profiles |
-| `lab/` | the PEB-overwrite payload and how to run it (`lab/README.md`) |
-| `tests/` | hermetic tests + real ETW/Sysmon fixtures in `tests/fixtures/` |
-| `sysmon/sysmon-argspoof.xml` | minimal Sysmon config (EID 1 and 25) |
-
 ## Sysmon (optional, recommended)
 
 With Sysmon running the detector adds an independent second baseline (`L1_BASELINE_DISAGREE`, works for processes that
