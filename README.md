@@ -59,11 +59,11 @@ Spoofing and concealment techniques often center on the PEB, which does not seem
 
 After some investigation and debugging, I discovered that `GetCommandLineW` returns a pointer directly to the command line within the PEB, whereas `GetCommandLineA` returns a pointer to an ANSI command line—which is converted from the command line retrieved from the PEB during the initialization phase. Therefore, by hooking or patching the two APIs `GetCommandLineA` and `GetCommandLineW`, it is possible to spoof the arguments during the process's execution.
 
-![Pointer cached for GetCommandlineA\W API in kernelbase.dll](imgs\init_getcommandline.png)
+![Pointer cached for GetCommandlineA\W API in kernelbase.dll](imgs/init_getcommandline.png)
 
 The process of obtaining arguments for `main`, `wmain`, or `WinMain` is configured via `_configure_wide_argv` / `_configure_narrow_argv`, which are called during startup in `__scrt_common_main_seh`. I observe that during this initialization phase, the process parses data from the `_wcmdln`/`_acmdln` pointers—located in the `.data` section of `ucrtbase`—to pass it into `main` and proceed with the program's execution. Therefore, the process must be spawned in a suspended state. At this point, the `__scrt_common_main_seh` function has not yet been called; we then force the process to load the necessary DLLs—such as `ucrtbase.dll`, `kernel32.dll`, `kernelbase.dll`, and `ntdll.dll`—and subsequently patch the `_wcmdln` and `_acmdln` values. This ensures that when arguments are passed to the `main` function during the execution of `__scrt_common_main_seh`, the spoofed values ​​are retrieved instead.
 
-![Init argument for __scrt_common_main_seh call in ucrtbase.dll](imgs\init_main_wmain_winmain.png)
+![Init argument for __scrt_common_main_seh call in ucrtbase.dll](imgs/init_main_wmain_winmain.png)
 
 ---> Finally, to perform argument spoofing without being detected by monitoring tools—such as Process Explorer, System Informer, or various event-logging and tracking utilities—I will focus on hooking and patching. Specifically, I will target the `GetCommandLineA/W` APIs and the `_wcmdln`/`_acmdln` pointers, as these represent the most common and convenient methods for a program to read its arguments.
 
@@ -79,7 +79,7 @@ ArgumentSpoofingHook.exe spawn --exe "C:\Windows\System32\notepad.exe" --visible
 
 The results show that I was able to open the intended target file, but neither the logs nor the monitoring tools detected the original arguments or any anomalies.
 
-![POC with spawn notepad.exe](imgs\poc_notepad_exe.png)
+![POC with spawn notepad.exe](imgs/poc_notepad_exe.png)
 
 Notepad uses GetCommandLineW to retrieve and parse arguments; to test the remaining scenarios, I wrote a simple program that calls GetCommandLineA/W and retrieves arguments via main/wmain.
 
@@ -91,7 +91,7 @@ ArgumentSpoofingHook.exe spawn --exe "SampleProcessWMain.exe" --visible "SampleP
 
 The result still works well with both main and wmain, just as I intended, and it effectively hides the arguments.
 
-![POC with spawn SampleProcessMain.exe](imgs\poc_samplemain.png)
+![POC with spawn SampleProcessMain.exe](imgs/poc_samplemain.png)
 
 ### Attach
 The Attach feature will be tested by hooking or patching the `GetCommandLineA/W` APIs within a target process. Subsequently, remote code injection and remote code execution will be performed to verify the functionality.
@@ -100,6 +100,6 @@ The Attach feature will be tested by hooking or patching the `GetCommandLineA/W`
 ArgumentSpoofingHook.exe attach --pid <PID> --spoof "C:\app.exe --real_arguments"
 ```
 
-![POC with spawn snipping tool](imgs\poc_attach.png)
+![POC with spawn snipping tool](imgs/poc_attach.png)
 
 
